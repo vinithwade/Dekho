@@ -9,8 +9,9 @@ export function MissingKeyScreen() {
       <Text style={styles.kicker}>Setup</Text>
       <Text style={styles.title}>API key</Text>
       <Text style={styles.body}>
-        Add your TMDB v3 key in{' '}
-        <Text style={styles.mono}>src/tmdbKey.ts</Text>, then reload.
+        Add your TMDB v3 key in a{' '}
+        <Text style={styles.mono}>.env</Text> file as{' '}
+        <Text style={styles.mono}>EXPO_PUBLIC_TMDB_API_KEY</Text>, then reload.
       </Text>
       <FocusButton
         label="Get a key"

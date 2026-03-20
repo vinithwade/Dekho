@@ -30,11 +30,9 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
+# local env files (keep secrets out of git)
+.env
 .env*.local
-
-# TMDB API key (use tmdbKey.example.ts as template)
-src/tmdbKey.ts
 
 # typescript
 *.tsbuildinfo

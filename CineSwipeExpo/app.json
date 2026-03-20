@@ -12,17 +12,31 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
+      "bundleIdentifier": "com.wadevinith.cineswipeexpo",
       "supportsTablet": true,
       "infoPlist": {
-        "LSApplicationQueriesSchemes": ["nflx", "hotstar", "aiv"]
+        "LSApplicationQueriesSchemes": [
+          "nflx",
+          "hotstar",
+          "aiv"
+        ]
       }
     },
     "android": {
+      "package": "com.wadevinith.cineswipeexpo",
       "queries": [
-        { "package": "com.netflix.mediaclient" },
-        { "package": "com.amazon.avod.thirdpartyclient" },
-        { "package": "in.startv.hotstar" },
-        { "package": "com.hotstar.android" }
+        {
+          "package": "com.netflix.mediaclient"
+        },
+        {
+          "package": "com.amazon.avod.thirdpartyclient"
+        },
+        {
+          "package": "in.startv.hotstar"
+        },
+        {
+          "package": "com.hotstar.android"
+        }
       ],
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
@@ -36,6 +50,12 @@
     },
     "plugins": [
       "expo-asset"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "01de2674-edb7-4b71-b837-7efe76bca779"
+      }
+    },
+    "owner": "wadevinith"
   }
 }
