@@ -9,9 +9,12 @@ export function MissingKeyScreen() {
       <Text style={styles.kicker}>Setup</Text>
       <Text style={styles.title}>API key</Text>
       <Text style={styles.body}>
-        Add your TMDB v3 key in a{' '}
-        <Text style={styles.mono}>.env</Text> file as{' '}
+        Local: create <Text style={styles.mono}>.env</Text> with{' '}
         <Text style={styles.mono}>EXPO_PUBLIC_TMDB_API_KEY</Text>, then reload.
+        {'\n\n'}
+        EAS builds: set the same variable in Expo → your project → Environment
+        variables for <Text style={styles.mono}>preview</Text> or{' '}
+        <Text style={styles.mono}>production</Text>, then rebuild.
       </Text>
       <FocusButton
         label="Get a key"
